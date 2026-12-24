@@ -58,3 +58,4 @@ function continuar() {
     <button onclick="location.reload()">VOLVER AL INICIO</button>
   `;
 }
+Actualizar script
