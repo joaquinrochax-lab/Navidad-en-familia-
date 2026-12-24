@@ -33,6 +33,7 @@ document.getElementById("empezar").addEventListener("click", mostrarPersonas);
 function mostrarPersonas() {
   app.innerHTML = `
     <h1>🎄 ¿Quién eres? 🎄</h1>
+
     <p>Selecciona tu nombre:</p>
 
     <select id="persona">
@@ -41,21 +42,20 @@ function mostrarPersonas() {
 
     <br><br>
 
-    <button onclick="continuar()">CONTINUAR</button>
+    <button onclick="saludar()">CONTINUAR</button>
   `;
 }
 
-function continuar() {
+function saludar() {
   const nombre = document.getElementById("persona").value;
 
   app.innerHTML = `
-    <h1>🎁 ¡Hola, ${nombre}! 🎁</h1>
+    <h1>🎁 ¡Feliz Navidad, ${nombre}! 🎁</h1>
 
-    <p>Gracias por celebrar esta Navidad con nosotros.</p>
+    <p>Gracias por ser parte de esta celebración.</p>
 
-    <p>Prepárate para vivir una noche llena de sorpresas, regalos y mucha magia. ✨🎄</p>
+    <p>❄️ ¡Que tengas una Navidad llena de alegría! ❄️</p>
 
     <button onclick="location.reload()">VOLVER AL INICIO</button>
   `;
 }
-Actualizar script
