@@ -1,18 +1,60 @@
 const app = document.getElementById("app");
 
-document.getElementById("empezar").addEventListener("click", function () {
+const personas = [
+  "Ñaña Moca",
+  "Darwin Ramirez",
+  "Cristi",
+  "Nando",
+  "Leito",
+  "Marcelo",
+  "Moquita Natalia",
+  "Tete",
+  "Susana",
+  "Esteban",
+  "Orlando",
+  "Santi",
+  "Lolita",
+  "Stephy",
+  "Alex",
+  "Mili",
+  "Jorge",
+  "Bryan",
+  "Edwin",
+  "Erika",
+  "Chalo",
+  "Nao",
+  "Gladys",
+  "Felipe",
+  "Joaquín"
+];
+
+document.getElementById("empezar").addEventListener("click", mostrarPersonas);
+
+function mostrarPersonas() {
   app.innerHTML = `
-    <h1>🎄 ¡Hola! 🎄</h1>
-    <p>¡El botón funciona perfectamente!</p>
-    <p>Bienvenido a la aventura de Navidad 2026.</p>
+    <h1>🎄 ¿Quién eres? 🎄</h1>
+    <p>Selecciona tu nombre:</p>
+
+    <select id="persona">
+      ${personas.map(nombre => `<option>${nombre}</option>`).join("")}
+    </select>
+
+    <br><br>
+
     <button onclick="continuar()">CONTINUAR</button>
   `;
-});
+}
 
 function continuar() {
+  const nombre = document.getElementById("persona").value;
+
   app.innerHTML = `
-    <h1>🎁 ¡Genial!</h1>
-    <p>Si estás viendo este mensaje, JavaScript está funcionando.</p>
-    <p>Ahora ya podemos empezar a crear el juego de Navidad.</p>
+    <h1>🎁 ¡Hola, ${nombre}! 🎁</h1>
+
+    <p>Gracias por celebrar esta Navidad con nosotros.</p>
+
+    <p>Prepárate para vivir una noche llena de sorpresas, regalos y mucha magia. ✨🎄</p>
+
+    <button onclick="location.reload()">VOLVER AL INICIO</button>
   `;
 }
